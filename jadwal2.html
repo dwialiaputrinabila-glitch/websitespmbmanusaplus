@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal PPDB 2026 - MA NU Sumber Agung</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+  --dur-hover: 280ms;   /* sebelumnya 120ms */
+  --dur-modal: 550ms;   /* sebelumnya 250ms */
+  --dur-page: 900ms;    /* sebelumnya 450ms */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+    body { background-color: #f8f9fa; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @keyframes poseFadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    .judul-anim { animation: poseFadeUp var(--dur-page) var(--ease-smooth) 50ms both; }
+    .item-1 { animation: poseFadeUp 450ms var(--ease-smooth) 120ms both; }
+    .item-2 { animation: poseFadeUp 450ms var(--ease-smooth) 220ms both; }
+    .item-3 { animation: poseFadeUp 450ms var(--ease-smooth) 320ms both; }
+    .item-4 { animation: poseFadeUp 450ms var(--ease-smooth) 420ms both; }
+    .item-5 { animation: poseFadeUp 450ms var(--ease-smooth) 520ms both; }
+
+    .timeline-item { transition: transform 200ms var(--ease-smooth), box-shadow 200ms var(--ease-smooth) !important; cursor: pointer; }
+    .timeline-item:hover { transform: translateX(8px) translateY(-3px) !important; box-shadow: 0 10px 24px rgba(13, 77, 44, 0.16) !important; }
+
+    .btn { transition: transform var(--dur-hover) var(--ease-spring) !important; }
+    .btn:hover { transform: translateY(-3px); }
+    .btn:active { transform: scale(0.91, 0.87) !important; }
+  </style>
+</head>
+<body class="py-5">
+  <div class="container">
+    <div class="text-center mb-4 judul-anim">
+      <span class="badge rounded-pill px-3 py-2 text-success mb-2" style="background-color: #e8f5ee;">Jadwal PPDB 2026</span>
+      <h2 class="fw-bold" style="color: #0d4d2c;">Timeline Penerimaan Peserta Didik Baru</h2>
+    </div>
+
+    <div class="card border-0 shadow rounded-4 p-4">
+      <div class="timeline-item item-1 d-flex align-items-center justify-content-between p-3 mb-3 rounded-3 bg-light border-start border-4 border-success">
+        <div class="d-flex align-items-center gap-3">
+          <div class="p-3 rounded-3 text-success" style="background-color: #e8f5ee;"><i class="bi bi-pencil-square fs-4"></i></div>
+          <div><h6 class="fw-bold mb-0">Pendaftaran Gelombang 1</h6><small class="text-muted">Januari – Maret 2026</small></div>
+        </div>
+        <span class="badge rounded-pill text-success px-3 py-2" style="background-color: #e8f5ee;">Tahap 1</span>
+      </div>
+
+      <div class="timeline-item item-2 d-flex align-items-center justify-content-between p-3 mb-3 rounded-3 bg-light border-start border-4 border-success">
+        <div class="d-flex align-items-center gap-3">
+          <div class="p-3 rounded-3 text-success" style="background-color: #e8f5ee;"><i class="bi bi-calendar-plus fs-4"></i></div>
+          <div><h6 class="fw-bold mb-0">Pendaftaran Gelombang 2</h6><small class="text-muted">April – Juni 2026</small></div>
+        </div>
+        <span class="badge rounded-pill text-success px-3 py-2" style="background-color: #e8f5ee;">Tahap 2</span>
+      </div>
+
+      <div class="timeline-item item-3 d-flex align-items-center justify-content-between p-3 mb-3 rounded-3 bg-light border-start border-4 border-success">
+        <div class="d-flex align-items-center gap-3">
+          <div class="p-3 rounded-3 text-success" style="background-color: #e8f5ee;"><i class="bi bi-file-earmark-check fs-4"></i></div>
+          <div><h6 class="fw-bold mb-0">Seleksi & Verifikasi Berkas</h6><small class="text-muted">Juni 2026</small></div>
+        </div>
+        <span class="badge rounded-pill text-success px-3 py-2" style="background-color: #e8f5ee;">Tahap 3</span>
+      </div>
+
+      <div class="timeline-item item-4 d-flex align-items-center justify-content-between p-3 mb-3 rounded-3 bg-light border-start border-4 border-success">
+        <div class="d-flex align-items-center gap-3">
+          <div class="p-3 rounded-3 text-success" style="background-color: #e8f5ee;"><i class="bi bi-megaphone fs-4"></i></div>
+          <div><h6 class="fw-bold mb-0">Pengumuman Kelulusan</h6><small class="text-muted">Akhir Juni 2026</small></div>
+        </div>
+        <span class="badge rounded-pill text-success px-3 py-2" style="background-color: #e8f5ee;">Tahap 4</span>
+      </div>
+
+      <div class="timeline-item item-5 d-flex align-items-center justify-content-between p-3 rounded-3 bg-light border-start border-4 border-success">
+        <div class="d-flex align-items-center gap-3">
+          <div class="p-3 rounded-3 text-success" style="background-color: #e8f5ee;"><i class="bi bi-person-check fs-4"></i></div>
+          <div><h6 class="fw-bold mb-0">Daftar Ulang & MATSAMA</h6><small class="text-muted">Juli 2026</small></div>
+        </div>
+        <span class="badge rounded-pill text-success px-3 py-2" style="background-color: #e8f5ee;">Tahap 5</span>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="daftar.html" class="btn btn-success px-4">Daftar Sekarang</a>
+      <a href="index.html" class="btn btn-outline-secondary ms-2">Beranda</a>
+    </div>
+  </div>
+</body>
+</html>

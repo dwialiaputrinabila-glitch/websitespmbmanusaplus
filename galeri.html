@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri - MA NU Sumber Agung</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --dur-hover: 280ms;
+      --dur-modal: 550ms;
+      --dur-page: 900ms;
+      --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    body { background-color: #f8f9fa; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @keyframes poseFadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+    .judul-anim { animation: poseFadeUp var(--dur-page) var(--ease-smooth) 50ms both; }
+    .gal-1 { animation: poseFadeUp 450ms var(--ease-smooth) 100ms both; }
+    .gal-2 { animation: poseFadeUp 450ms var(--ease-smooth) 180ms both; }
+    .gal-3 { animation: poseFadeUp 450ms var(--ease-smooth) 260ms both; }
+    .gal-4 { animation: poseFadeUp 450ms var(--ease-smooth) 340ms both; }
+    .gal-5 { animation: poseFadeUp 450ms var(--ease-smooth) 420ms both; }
+    .gal-6 { animation: poseFadeUp 450ms var(--ease-smooth) 500ms both; }
+    .gal-7 { animation: poseFadeUp 450ms var(--ease-smooth) 580ms both; }
+    .gal-8 { animation: poseFadeUp 450ms var(--ease-smooth) 660ms both; }
+
+    .kartu-animasi { transition: transform 250ms var(--ease-smooth), box-shadow 220ms var(--ease-smooth) !important; cursor: pointer; }
+    .kartu-animasi:hover { transform: translateY(-10px) scale(1.03) !important; box-shadow: 0 18px 34px rgba(13, 77, 44, 0.22) !important; }
+    .foto-galeri { width: 100%; height: 190px; object-fit: cover; transition: transform 300ms var(--ease-smooth); }
+    .kartu-animasi:hover .foto-galeri { transform: scale(1.08); }
+
+    .btn { transition: transform var(--dur-hover) var(--ease-spring) !important; }
+    .btn:active { transform: scale(0.92, 0.88) !important; }
+  </style>
+</head>
+<body class="py-5">
+  <div class="container">
+    <div class="text-center mb-5 judul-anim">
+      <h2 class="fw-bold text-success text-uppercase">GALERI MA NU SUMBER AGUNG</h2>
+      <p class="text-muted">Dokumentasi kegiatan siswa dan fasilitas sekolah</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-md-3 gal-1"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="gambarsekolah.png.png" class="foto-galeri" alt="Lingkungan Sekolah"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Lingkungan Sekolah</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-2"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="upacara.png" class="foto-galeri" alt="Upacara Bendera"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Upacara Bendera</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-3"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="labkom.jpeg" class="foto-galeri" alt="Laboratorium Komputer"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Laboratorium Komputer</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-4"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="pramuka.png" class="foto-galeri" alt="Ekstrakulikuler Pramuka"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Pramuka</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-5"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="eskultari.png.png" class="foto-galeri" alt="Ekstrakulikuler Tari"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Tari</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-6"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="volly.png" class="foto-galeri" alt="Ekstrakulikuler Volly"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Volly</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-7"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="futsal.png" class="foto-galeri" alt="Ekstrakulikuler Futsal"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Futsal</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-8"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="taffidz.jpeg" class="foto-galeri" alt="Tahfidz"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Tahfidz</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-4"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="prestasi.png" class="foto-galeri" alt="Siswa/i Berprestasi"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Siswa/i Berprestasi</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-5"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="paskib.png" class="foto-galeri" alt="Ekstrakulikuler Paskibraka"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Paskibraka</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-6"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="tenis.png" class="foto-galeri" alt="Ekstrakulikuler Tenis"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Tenis</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-7"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="hadroh.png" class="foto-galeri" alt="Ekstrakulikuler Hadroh"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Hadroh</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-8"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="senimusik.png" class="foto-galeri" alt="Ekstrakulikuler Seni Musik"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Seni Musik</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-8"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="osis.png" class="foto-galeri" alt="OSIS MANUSA"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">OSIS MANUSA</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-8"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="eskulkomputer.png.png" class="foto-galeri" alt="Ekstrakulikuler Komputer"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Ekstrakulikuler Komputer</h6></div></div></div>
+      <div class="col-sm-6 col-md-3 gal-8"><div class="card kartu-animasi border-0 shadow-sm rounded-4 overflow-hidden h-100"><img src="lagibaca.png.png" class="foto-galeri" alt="Suasana Perpustakaan"><div class="card-body text-center"><h6 class="fw-bold text-success mb-0">Suasana Perpustakaan</h6></div></div></div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="index.html" class="btn btn-outline-success">Kembali ke Beranda</a>
+    </div>
+  </div>
+</body>
+</html>

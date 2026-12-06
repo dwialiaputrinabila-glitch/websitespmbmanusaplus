@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syarat Pendaftaran - MA NU Sumber Agung</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --dur-hover: 280ms;
+      --dur-modal: 550ms;
+      --dur-page: 900ms;
+      --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    body { background-color: #f8f9fa; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @keyframes poseFadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .stagger-1 { animation: poseFadeUp var(--dur-page) var(--ease-smooth) 50ms both; }
+    .stagger-2 { animation: poseFadeUp var(--dur-page) var(--ease-smooth) 200ms both; }
+    .stagger-3 { animation: poseFadeUp var(--dur-page) var(--ease-smooth) 350ms both; }
+
+    .kartu-animasi { transition: transform 250ms var(--ease-smooth), box-shadow 250ms var(--ease-smooth) !important; }
+    .kartu-animasi:hover { transform: translateY(-9px) scale(1.01) !important; box-shadow: 0 18px 36px rgba(13, 77, 44, 0.2) !important; }
+
+    .foto-syarat { width: 100%; height: 100%; min-height: 220px; object-fit: cover; transition: transform 300ms var(--ease-smooth); }
+    .kartu-animasi:hover .foto-syarat { transform: scale(1.06); }
+
+    .btn { transition: transform var(--dur-hover) var(--ease-spring), box-shadow var(--dur-hover) var(--ease-smooth) !important; }
+    .btn:hover { transform: translateY(-3px); }
+    .btn:active { transform: scale(0.91, 0.87) !important; }
+
+    @keyframes animConfetti { 0% { opacity: 1; transform: translate(0, 0) scale(1); } 100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.3); } }
+    .anim-confetti-dot { position: fixed; width: 10px; height: 10px; border-radius: 50%; pointer-events: none; z-index: 9999; animation: animConfetti 650ms var(--ease-smooth) forwards; }
+  </style>
+</head>
+<body class="py-5">
+  <div class="container">
+    <div class="text-center mb-5 stagger-1">
+      <span class="badge rounded-pill px-4 py-2 fs-6" style="background-color: #0d4d2c;">Persyaratan Pendaftaran</span>
+    </div>
+
+    <!-- Baris 1: Foto Kiri + Persyaratan Umum Kanan -->
+    <div class="row g-4 align-items-stretch mb-4 stagger-2">
+      <div class="col-md-4">
+        <div class="kartu-animasi rounded-4 overflow-hidden shadow h-100">
+          <img src="2cowo.png.png" class="foto-syarat" alt="Persyaratan Umum">
+        </div>
+      </div>
+      <div class="col-md-8">
+        <div class="card kartu-animasi border-0 shadow rounded-4 p-4 h-100">
+          <h4 class="fw-bold text-success mb-3">Persyaratan Umum</h4>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Lulusan SMP/MTs atau sederajat.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Mengisi formulir pendaftaran secara online atau langsung.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Fotokopi Kartu Keluarga (KK) dan Akta Kelahiran.</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Pas foto terbaru ukuran 3x4 sebanyak 4 lembar.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Baris 2: Persyaratan Khusus Kiri + Foto Kanan -->
+    <div class="row g-4 align-items-stretch stagger-3">
+      <div class="col-md-8">
+        <div class="card kartu-animasi border-0 shadow rounded-4 p-4 h-100">
+          <h4 class="fw-bold text-success mb-3">Persyaratan Khusus</h4>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Fotokopi Ijazah atau Surat Keterangan Lulus (SKL) dilegalisir.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Melampirkan NISN yang valid.</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Sertifikat prestasi akademik/non-akademik (jika ada).</li>
+          </ul>
+          <div class="mt-auto">
+            <a href="daftar.html" id="btnDaftarSyarat" class="btn btn-success fw-bold px-4" style="background-color: #0d4d2c;">Daftar Sekarang</a>
+            <a href="index.html" class="btn btn-outline-secondary ms-2">Beranda</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="kartu-animasi rounded-4 overflow-hidden shadow h-100">
+          <img src="2cewe.png.png" class="foto-syarat" alt="Persyaratan Khusus">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("btnDaftarSyarat").addEventListener("click", function (e) {
+      e.preventDefault();
+      const targetUrl = this.getAttribute("href");
+      const rect = this.getBoundingClientRect();
+      const colors = ["#198754", "#ffc107", "#0d4d2c", "#20c997"];
+      for (let i = 0; i < 16; i++) {
+        const dot = document.createElement("span");
+        dot.className = "anim-confetti-dot";
+        dot.style.left = rect.left + rect.width / 2 + "px";
+        dot.style.top = rect.top + rect.height / 2 + "px";
+        dot.style.backgroundColor = colors[i % colors.length];
+        const a = (Math.PI * 2 * i) / 16, d = 40 + Math.random() * 40;
+        dot.style.setProperty("--tx", Math.cos(a) * d + "px");
+        dot.style.setProperty("--ty", Math.sin(a) * d - 15 + "px");
+        document.body.appendChild(dot);
+        setTimeout(() => dot.remove(), 700);
+      }
+      setTimeout(() => { window.location.href = targetUrl; }, 380);
+    });
+  </script>
+</body>
+</html>
